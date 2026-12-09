@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Chat Client</title>
+  <link rel="stylesheet" href="client.css">
+</head>
+<body>
+  <!-- Halaman login client -->
+  <div id="login" class="card">
+    <h1>Masuk sebagai Client</h1>
+    <input id="name" placeholder="Nama (mis. Client 1)" maxlength="20" autofocus>
+    <button id="btnJoin">Masuk</button>
+    <p id="loginMsg"></p>
+  </div>
+
+  <!-- Halaman utama aplikasi chat -->
+  <div id="app" hidden>
+    <aside>
+      <h2 id="me"></h2>
+      <small id="info"></small>
+      <label class="chk all"><input type="checkbox" id="chkAll"> Kirim ke SEMUA</label>
+      <h3>Pilih penerima</h3>
+      <div id="users"></div>
+      <small class="hint">1 penerima = pesan pribadi<br>2+ penerima = pesan grup</small>
+    </aside>
+    <main>
+      <div id="msgs"></div>
+      <div id="target">Pilih penerima di sebelah kiri</div>
+      <div class="composer">
+        <input id="text" placeholder="Tulis pesan..." maxlength="1000">
+        <button id="btnSend">Kirim</button>
+      </div>
+    </main>
+  </div>
+  <script src="client.js"></script>
+</body>
+</html>

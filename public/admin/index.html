@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin Panel</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <!-- Halaman login admin -->
+  <div id="login" class="card">
+    <h1>Login Admin</h1>
+    <input id="password" type="password" placeholder="Password admin" autofocus>
+    <button id="btnLogin">Masuk</button>
+    <p id="loginMsg"></p>
+  </div>
+
+  <!-- Panel utama admin -->
+  <div id="panel" hidden>
+    <header>
+      <h1>Admin Panel</h1>
+      <div class="cap">
+        Kapasitas client:
+        <button id="minus">−</button>
+        <input id="max" type="number" min="0" max="100" value="2">
+        <button id="plus">+</button>
+        <button id="save">Simpan</button>
+        <span id="status"></span>
+      </div>
+    </header>
+    <div class="grid">
+      <section>
+        <h2>Client aktif</h2>
+        <div id="clients"></div>
+        <h2>Antrian (menunggu slot)</h2>
+        <div id="waiting"></div>
+      </section>
+      <section class="wide">
+        <h2>Monitor semua pesan
+          <select id="filter">
+            <option value="ALL">Semua</option>
+            <option value="PRIBADI">Pribadi</option>
+            <option value="GRUP">Grup</option>
+            <option value="SEMUA">Broadcast</option>
+          </select>
+        </h2>
+        <div id="msgs"></div>
+      </section>
+    </div>
+  </div>
+  <script src="admin.js"></script>
+</body>
+</html>
